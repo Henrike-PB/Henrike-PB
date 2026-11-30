@@ -7,7 +7,7 @@
   <rect x="19" y="14" width="6" height="6" rx="1.5" fill="#121a26"/>
   <text x="38" y="21.5" font-size="11"><tspan fill="#7d8896">henrike-pb</tspan><tspan fill="#4b5563">  /  </tspan><tspan fill="#7d8896">dags</tspan><tspan fill="#4b5563">  /  </tspan><tspan fill="#7d8896">contribuicoes</tspan><tspan fill="#4b5563">  /  </tspan><tspan fill="#e6edf3">grid</tspan></text>
   <text x="844" y="21.5" font-size="11" text-anchor="end" fill="#7d8896">2026-11-30</text>
-<text x="20" y="56" font-size="11" fill="#7d8896">dag_id=<tspan fill="#e6edf3">contribuicoes</tspan>   runs=<tspan fill="#e6edf3">53 semanas</tspan>   total=<tspan fill="#2ea043">306</tspan>   dias_ativos=<tspan fill="#e6edf3">51</tspan>   melhor_dia=<tspan fill="#e6edf3">26/11/2026 (39)</tspan>   visitantes=<tspan fill="#017cee">77</tspan></text>
+<text x="20" y="56" font-size="11" fill="#7d8896">dag_id=<tspan fill="#e6edf3">contribuicoes</tspan>   runs=<tspan fill="#e6edf3">53 semanas</tspan>   total=<tspan fill="#2ea043">307</tspan>   dias_ativos=<tspan fill="#e6edf3">53</tspan>   melhor_dia=<tspan fill="#e6edf3">26/11/2026 (39)</tspan>   visitantes=<tspan fill="#017cee">77</tspan></text>
 <text x="20" y="106" font-size="9" fill="#4b5563">semana</text>
 <rect class="bar" style="animation-delay:0.000s" x="92" y="106" width="11" height="2" rx="2" fill="#2ea043" opacity="1"><title>semana de 30/11: 1</title></rect>
 <rect class="bar" style="animation-delay:0.012s" x="106" y="106" width="11" height="2" rx="2" fill="#4b5563" opacity="0.5"><title>semana de 07/12: 0</title></rect>
@@ -61,7 +61,7 @@
 <rect class="bar" style="animation-delay:0.588s" x="778" y="85" width="11" height="23" rx="2" fill="#2ea043" opacity="1"><title>semana de 08/11: 40</title></rect>
 <rect class="bar" style="animation-delay:0.600s" x="792" y="106" width="11" height="2" rx="2" fill="#4b5563" opacity="0.5"><title>semana de 15/11: 0</title></rect>
 <rect class="bar" style="animation-delay:0.612s" x="806" y="74" width="11" height="34" rx="2" fill="#2ea043" opacity="1"><title>semana de 22/11: 58</title></rect>
-<rect class="bar pulse" style="animation-delay:0.624s" x="820" y="104" width="11" height="4" rx="2" fill="#a3e635" opacity="1"><title>semana de 29/11: 6</title></rect>
+<rect class="bar pulse" style="animation-delay:0.624s" x="820" y="104" width="11" height="4" rx="2" fill="#a3e635" opacity="1"><title>semana de 29/11: 7</title></rect>
 <text x="106" y="123" font-size="9.5" fill="#7d8896">dez</text>
 <text x="162" y="123" font-size="9.5" fill="#7d8896">jan</text>
 <text x="218" y="123" font-size="9.5" fill="#7d8896">fev</text>
@@ -166,8 +166,8 @@
 <rect class="cell" style="animation-delay:0.132s" x="246" y="200" width="11" height="11" rx="2.5" fill="#151c27"><title>20/02/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.132s" x="246" y="214" width="11" height="11" rx="2.5" fill="#151c27"><title>21/02/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.144s" x="260" y="130" width="11" height="11" rx="2.5" fill="#151c27"><title>22/02/2026: 0</title></rect>
-<rect class="cell" style="animation-delay:0.144s" x="260" y="144" width="11" height="11" rx="2.5" fill="#0f3b24"><title>23/02/2026: 5</title></rect>
-<rect class="cell" style="animation-delay:0.144s" x="260" y="158" width="11" height="11" rx="2.5" fill="#0f3b24"><title>24/02/2026: 4</title></rect>
+<rect class="cell" style="animation-delay:0.144s" x="260" y="144" width="11" height="11" rx="2.5" fill="#0f3b24"><title>23/02/2026: 4</title></rect>
+<rect class="cell" style="animation-delay:0.144s" x="260" y="158" width="11" height="11" rx="2.5" fill="#0f3b24"><title>24/02/2026: 5</title></rect>
 <rect class="cell" style="animation-delay:0.144s" x="260" y="172" width="11" height="11" rx="2.5" fill="#16632f"><title>25/02/2026: 10</title></rect>
 <rect class="cell" style="animation-delay:0.144s" x="260" y="186" width="11" height="11" rx="2.5" fill="#151c27"><title>26/02/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.144s" x="260" y="200" width="11" height="11" rx="2.5" fill="#151c27"><title>27/02/2026: 0</title></rect>
@@ -188,8 +188,8 @@
 <rect class="cell" style="animation-delay:0.168s" x="288" y="214" width="11" height="11" rx="2.5" fill="#151c27"><title>14/03/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.180s" x="302" y="130" width="11" height="11" rx="2.5" fill="#151c27"><title>15/03/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.180s" x="302" y="144" width="11" height="11" rx="2.5" fill="#0f3b24"><title>16/03/2026: 3</title></rect>
-<rect class="cell" style="animation-delay:0.180s" x="302" y="158" width="11" height="11" rx="2.5" fill="#16632f"><title>17/03/2026: 12</title></rect>
-<rect class="cell" style="animation-delay:0.180s" x="302" y="172" width="11" height="11" rx="2.5" fill="#151c27"><title>18/03/2026: 0</title></rect>
+<rect class="cell" style="animation-delay:0.180s" x="302" y="158" width="11" height="11" rx="2.5" fill="#16632f"><title>17/03/2026: 11</title></rect>
+<rect class="cell" style="animation-delay:0.180s" x="302" y="172" width="11" height="11" rx="2.5" fill="#0f3b24"><title>18/03/2026: 1</title></rect>
 <rect class="cell" style="animation-delay:0.180s" x="302" y="186" width="11" height="11" rx="2.5" fill="#151c27"><title>19/03/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.180s" x="302" y="200" width="11" height="11" rx="2.5" fill="#151c27"><title>20/03/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.180s" x="302" y="214" width="11" height="11" rx="2.5" fill="#151c27"><title>21/03/2026: 0</title></rect>
@@ -200,8 +200,8 @@
 <rect class="cell" style="animation-delay:0.192s" x="316" y="186" width="11" height="11" rx="2.5" fill="#151c27"><title>26/03/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.192s" x="316" y="200" width="11" height="11" rx="2.5" fill="#0f3b24"><title>27/03/2026: 4</title></rect>
 <rect class="cell" style="animation-delay:0.192s" x="316" y="214" width="11" height="11" rx="2.5" fill="#0f3b24"><title>28/03/2026: 4</title></rect>
-<rect class="cell" style="animation-delay:0.204s" x="330" y="130" width="11" height="11" rx="2.5" fill="#0f3b24"><title>29/03/2026: 2</title></rect>
-<rect class="cell" style="animation-delay:0.204s" x="330" y="144" width="11" height="11" rx="2.5" fill="#151c27"><title>30/03/2026: 0</title></rect>
+<rect class="cell" style="animation-delay:0.204s" x="330" y="130" width="11" height="11" rx="2.5" fill="#0f3b24"><title>29/03/2026: 1</title></rect>
+<rect class="cell" style="animation-delay:0.204s" x="330" y="144" width="11" height="11" rx="2.5" fill="#0f3b24"><title>30/03/2026: 1</title></rect>
 <rect class="cell" style="animation-delay:0.204s" x="330" y="158" width="11" height="11" rx="2.5" fill="#151c27"><title>31/03/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.204s" x="330" y="172" width="11" height="11" rx="2.5" fill="#151c27"><title>01/04/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.204s" x="330" y="186" width="11" height="11" rx="2.5" fill="#151c27"><title>02/04/2026: 0</title></rect>
@@ -446,7 +446,7 @@
 <rect class="cell" style="animation-delay:0.612s" x="806" y="200" width="11" height="11" rx="2.5" fill="#151c27"><title>27/11/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.612s" x="806" y="214" width="11" height="11" rx="2.5" fill="#151c27"><title>28/11/2026: 0</title></rect>
 <rect class="cell" style="animation-delay:0.624s" x="820" y="130" width="11" height="11" rx="2.5" fill="#0f3b24"><title>29/11/2026: 4</title></rect>
-<rect class="cell pulse" style="animation-delay:0.624s" x="820" y="144" width="11" height="11" rx="2.5" fill="#0f3b24" stroke="#a3e635" stroke-width="1.5"><title>30/11/2026: 2</title></rect>
+<rect class="cell pulse" style="animation-delay:0.624s" x="820" y="144" width="11" height="11" rx="2.5" fill="#0f3b24" stroke="#a3e635" stroke-width="1.5"><title>30/11/2026: 3</title></rect>
 <text x="20" y="250" font-size="10" fill="#4b5563">barras = total da semana · quadrados = contribuições do dia · atualiza todo dia</text>
 <text x="653" y="250" font-size="10" fill="#7d8896" text-anchor="end">menos</text>
 <rect x="661" y="241" width="11" height="11" rx="2.5" fill="#151c27"/>
