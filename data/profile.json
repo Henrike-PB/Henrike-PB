@@ -347,6 +347,19 @@
       ]
     },
     {
+      "repo": "hubspot-incremental-collector",
+      "desc": "Coleta contatos e negócios do HubSpot e grava só o que mudou: Parquet por data e histórico no SQLite.",
+      "stack": [
+        "Python",
+        "HubSpot API",
+        "PyArrow",
+        "SQLite",
+        "pytest",
+        "mypy strict",
+        "GitHub Actions"
+      ]
+    },
+    {
       "repo": "offtape",
       "desc": "Playlist do Spotify no pen drive do carro: acha cada música no YouTube, baixa em MP3 e retoma o que faltou.",
       "stack": [
